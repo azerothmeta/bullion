@@ -1,0 +1,14 @@
+## Interface: 16001, 16002, 16000, 11505, 11504
+## Title: |cfff5c451Bullion|r
+## Notes: Live G/hr (Auctionator + vendor fallback), 5/hr & Hardcore 24h lockouts, Next Best Run, and shareable PnL Flex Cards
+## Author: Azeroth Meta
+## Version: 0.4.3-beta
+## IconTexture: Interface\Icons\INV_Ingot_03
+## AddonCompartmentFunc: Bullion_OnCompartmentClick
+## OptionalDeps: Auctionator
+## X-Website: https://azerothmeta.com/go/bullion
+## X-Curse-Project-ID: 1911508
+## X-WoWI-ID: 27442
+## SavedVariables: BullionDB, AzerothMetaTrackerDB
+
+Bullion.lua
